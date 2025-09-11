@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LoadBalancer.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+28656982c5d2eac65602cf78f76d3ad545ddf674")]
 [assembly: System.Reflection.AssemblyProductAttribute("LoadBalancer.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LoadBalancer.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "tfzACb9CcP8=",
+  "dgSpecHash": "eoM9ZIMmIbM=",
   "success": true,
   "projectFilePath": "/Users/haroldasvaranauskas/Desktop/LoadBalancer/LoadBalancer.Tests/LoadBalancer.Tests.csproj",
   "expectedPackageFiles": [
@@ -21,9 +21,7 @@
     "/Users/haroldasvaranauskas/.nuget/packages/xunit.core/2.9.3/xunit.core.2.9.3.nupkg.sha512",
     "/Users/haroldasvaranauskas/.nuget/packages/xunit.extensibility.core/2.9.3/xunit.extensibility.core.2.9.3.nupkg.sha512",
     "/Users/haroldasvaranauskas/.nuget/packages/xunit.extensibility.execution/2.9.3/xunit.extensibility.execution.2.9.3.nupkg.sha512",
-    "/Users/haroldasvaranauskas/.nuget/packages/xunit.runner.visualstudio/3.1.1/xunit.runner.visualstudio.3.1.1.nupkg.sha512",
-    "/Users/haroldasvaranauskas/.nuget/packages/microsoft.netcore.app.ref/8.0.14/microsoft.netcore.app.ref.8.0.14.nupkg.sha512",
-    "/Users/haroldasvaranauskas/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.14/microsoft.aspnetcore.app.ref.8.0.14.nupkg.sha512"
+    "/Users/haroldasvaranauskas/.nuget/packages/xunit.runner.visualstudio/3.1.1/xunit.runner.visualstudio.3.1.1.nupkg.sha512"
   ],
   "logs": []
 }

@@ -7,9 +7,5 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
-    <ItemGroup>
-      <Content Include="LoadBalancer.Tests\LoadBalancer.Tests.csproj" />
-    </ItemGroup>
-
 
 </Project>
