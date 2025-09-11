@@ -1,0 +1,26 @@
+LoadBalancer/bin/
+LoadBalancer/obj/
+LoadBalancer/packages/
+LoadBalancer/riderModule.iml
+LoadBalancer/_ReSharper.Caches/
+LoadBalancer.Tests/bin/
+LoadBalancer.Tests/obj/
+LoadBalancer.Tests/riderModule.iml
+LoadBalancer.Tests/_ReSharper.Caches/
+SomeServices/node_modules/
+# JetBrains IDEs
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / secret files
+.env
+
+# Logs
+*.log
+
+# Visual Studio
+*.user
+*.suo
