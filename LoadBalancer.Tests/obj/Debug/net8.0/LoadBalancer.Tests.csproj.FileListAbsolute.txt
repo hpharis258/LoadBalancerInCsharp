@@ -105,3 +105,4 @@
 /Users/haroldasvaranauskas/Desktop/LoadBalancer/LoadBalancer.Tests/obj/Debug/net8.0/LoadBalancer.Tests.pdb
 /Users/haroldasvaranauskas/Desktop/LoadBalancer/LoadBalancer.Tests/obj/Debug/net8.0/LoadBalancer.Tests.genruntimeconfig.cache
 /Users/haroldasvaranauskas/Desktop/LoadBalancer/LoadBalancer.Tests/obj/Debug/net8.0/ref/LoadBalancer.Tests.dll
+/Users/haroldasvaranauskas/Desktop/LoadBalancer/LoadBalancer.Tests/obj/Debug/net8.0/LoadBalancer.Tests.sourcelink.json

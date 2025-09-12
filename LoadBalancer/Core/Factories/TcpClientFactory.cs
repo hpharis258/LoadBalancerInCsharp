@@ -6,9 +6,5 @@ namespace LoadBalancer.Core.Factories;
 
 public class TcpClientFactory : ITcpClientFactory
 {
-    public TcpClient GetClient()
-    {
-        return new TcpClient();
-    }
-    
+    public ITcpClient GetClient() => new TcpClientWrapper();
 }

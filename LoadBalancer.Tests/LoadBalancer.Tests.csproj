@@ -20,8 +20,4 @@
     <ProjectReference Include="../LoadBalancer/LoadBalancer.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Fakes\" />
-  </ItemGroup>
-
 </Project>

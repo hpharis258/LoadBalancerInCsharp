@@ -57,7 +57,7 @@ public class HealthChecker : IHealthChecker
         using var linked = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken, timeoutCancelationTokenSource.Token);
         try
         {
-            using var client = _tcpClientFactory.GetClient();
+            var client = _tcpClientFactory.GetClient();
             linked.Token.Register(() =>
             {
                 try

@@ -5,5 +5,5 @@ namespace LoadBalancer.Interfaces;
 
 public interface ITcpClientFactory
 { 
-    TcpClient GetClient();
+    ITcpClient GetClient();
 }

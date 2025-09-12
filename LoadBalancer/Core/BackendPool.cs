@@ -16,11 +16,6 @@ public class BackendPool : IBackendPool
         _strategy = strategy;
     }
 
-
-    public IReadOnlyList<IBackendServer> All => AllServers;
-
-    
-
     public IBackendServer PickServer(IPEndPoint clientEp)
     {
         var healthy = AllServers.Where(s => s.IsHealthy).ToList();
